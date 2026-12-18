@@ -1,0 +1,59 @@
+ls
+ls -l
+ls -a
+
+cd Desktop
+cd ..
+cd /
+cd ~
+
+touch demo.txt
+
+mv demo.txt new.txt
+mv new.txt Desktop/
+
+rm new.txt
+rm -r myfolder
+
+man ls
+man cd
+man mkdir
+
+mkdir myfolder
+mkdir test
+
+rmdir test
+
+tar -cvf backup.tar myfolder
+tar -xvf backup.tar
+tar -tvf backup.tar
+
+
+gzip demo.txt
+gzip -d demo.txt.gz
+
+cat demo.txt
+cat > demo.txt
+
+more demo.txt
+
+less demo.txt
+
+ps
+ps aux
+
+sudo apt update
+sudo apt upgrade
+sudo reboot
+
+crontab -e
+
+sudo chown pi demo.txt
+sudo chown pi:pi demo.txt
+
+sudo chgrp pi demo.txt
+
+ping google.com
+ping -c 4 google.com
+
+

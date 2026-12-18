@@ -1,0 +1,19 @@
+#include <dummy.h>
+
+
+
+const int buzzerPin = D5; 
+
+void setup() {
+  pinMode(buzzerPin, OUTPUT);  
+}
+
+void loop() {
+
+  digitalWrite(buzzerPin, HIGH);
+  delay(1000);  // 1 second delay
+
+
+  digitalWrite(buzzerPin, LOW);
+  delay(1000);  // 1 second delay
+}
